@@ -240,6 +240,7 @@ GameObject:
   - component: {fileID: 173969385}
   - component: {fileID: 173969384}
   - component: {fileID: 173969383}
+  - component: {fileID: 173969387}
   m_Layer: 0
   m_Name: Sphere
   m_TagString: Untagged
@@ -333,6 +334,27 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &173969387
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 173969382}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &184308732
 GameObject:
   m_ObjectHideFlags: 0
@@ -367,6 +389,8 @@ PlayableDirector:
   m_SceneBindings:
   - key: {fileID: 1026128668331095012, guid: 4abcaa9ba524553d4835a36b02b18f5f, type: 2}
     value: {fileID: 575156419}
+  - key: {fileID: 4249164871180908398, guid: 4abcaa9ba524553d4835a36b02b18f5f, type: 2}
+    value: {fileID: 173969387}
   m_ExposedReferences:
     m_References: []
 --- !u!4 &184308734
